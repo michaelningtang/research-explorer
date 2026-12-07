@@ -1,0 +1,53 @@
+{
+  "name": "research-explorer",
+  "version": "1.0.0",
+  "description": "Technology Research Explorer — interactive MCP App and Antigravity plugin for organizing research topics, artifacts, notes, topic merging with provenance lineage, and AI synthesis.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/michaelningtang/research-explorer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/michaelningtang/research-explorer.git"
+  },
+  "bin": {
+    "research-explorer-mcp": "./dist/main.mjs",
+    "research-explorer-cli": "./skills/tech-research-explorer/scripts/explorer-cli.mjs"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:ui:explorer": "INPUT=explorer.html vite build",
+    "build:ui:card": "INPUT=topic-card.html vite build",
+    "build:server": "node scripts/build-server.mjs",
+    "build": "npm run typecheck && npm run build:ui:explorer && npm run build:ui:card && npm run build:server",
+    "start": "node dist/main.mjs",
+    "start:stdio": "node dist/main.mjs --stdio",
+    "dev": "tsx src/server/main.ts",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/express": "^2.0.0",
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/node": "^2.0.0",
+    "@modelcontextprotocol/server": "^2.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.0.0",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "esbuild": "^0.25.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.2.0"
+  }
+}

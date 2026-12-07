@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "research-explorer",
+  "displayName": "Technology Research Explorer",
+  "version": "1.0.0",
+  "description": "Interactive research notebook for organizing technology topics, papers, repos, snippets, and notes with MCP App views, topic merging with provenance lineage, and AI synthesis.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open my Technology Research Explorer workspace",
+    "Research WebGPU compute shaders and save key specs, repos, and notes to a new topic",
+    "Review my research topics for overlaps and merge related topics with provenance tracking"
+  ],
+  "author": {
+    "name": "michaelningtang",
+    "url": "https://github.com/michaelningtang"
+  },
+  "homepage": "https://github.com/michaelningtang/research-explorer",
+  "repository": "https://github.com/michaelningtang/research-explorer",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "mcp-app",
+    "knowledge-base",
+    "notes",
+    "papers",
+    "bookmarks",
+    "synthesis",
+    "merge"
+  ]
+}

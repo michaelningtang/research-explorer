@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="glow" x1="36" y1="32" x2="92" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98" />
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded badge with ~10% transparent padding -->
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)" />
+  <rect x="13" y="13" width="102" height="102" rx="23" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2" />
+  <!-- Research merge-graph / knowledge nodes emblem -->
+  <path
+    d="M42 40V60C42 71 51 78 64 78M86 40V60C86 71 77 78 64 78M64 78V92"
+    stroke="url(#glow)"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="42" cy="40" r="8" fill="#FFFFFF" />
+  <circle cx="86" cy="40" r="8" fill="#FFFFFF" />
+  <circle cx="64" cy="92" r="9" fill="#FFFFFF" />
+  <circle cx="64" cy="92" r="4" fill="#4F46E5" />
+</svg>

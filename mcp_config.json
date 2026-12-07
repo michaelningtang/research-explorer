@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "explorer": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/main.mjs",
+        "--stdio",
+        "--data-dir",
+        "${PLUGIN_DATA}"
+      ]
+    }
+  }
+}
